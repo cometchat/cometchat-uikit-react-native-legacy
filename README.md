@@ -1,8 +1,13 @@
+> [!CAUTION]
+> **This is the legacy CometChat React Native UI Kit (v4, last release 4.3.26). It is no longer maintained.**
+>
+> Try our new React Native UI Kit: **[cometchat/cometchat-uikit-react-native](https://github.com/cometchat/cometchat-uikit-react-native)** · [Documentation](https://www.cometchat.com/docs/ui-kit/react-native/overview) · [Upgrade guide](https://www.cometchat.com/docs/ui-kit/react-native/upgrading-from-v4)
+
 <p align="center">
   <img alt="CometChat" src="https://assets.cometchat.io/website/images/logos/banner.png">
 </p>
 
-# CometChat UI Kit for React Native
+# CometChat UI Kit for React Native (Legacy)
 
 The CometChat React Native UI Kit provides a pre-built user interface kit that developers can use to quickly integrate a reliable & fully-featured chat experience into an existing or a new app.
 
